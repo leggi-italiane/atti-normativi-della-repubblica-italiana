@@ -426,11 +426,9 @@ Il Senato della Repubblica e' eletto a base regionale.
 
 Il numero dei senatori elettivi e' di trecentoquindici.
 
-Nessuna Regione puo' avere un numero di senatori inferiore a sette.
+Nessuna Regione puo' avere un numero di senatori inferiore a sette; il Molise ne ha due, la Valle d'Aosta uno.
 
-La Valle d'Aosta ha un solo senatore.
-
-La ripartizione dei seggi tra le Regioni, previa applicazione delle disposizioni del precedente - comma, si effettua in proporzione alla popolazione delle Regioni, quale risulta dall'ultimo censimento generale, sulla base dei quozienti interi e dei piu' alti resti.
+La ripartizione dei seggi tra le Regioni, previa applicazione delle disposizioni del precedente comma, si effettua in proporzione alla popolazione delle Regioni quale risulta dall'ultimo censimento generale, sulla base dei quozienti interi e dei piu' alti resti.
 
 ## Art. 58.
 
@@ -1010,43 +1008,25 @@ In casi determinati dalla legge puo' essere esercitato il controllo di merito, n
 
 Sono costituite le seguenti Regioni:
 
-Piemonte;
+Piemonte; Marche;
 
-Valle d'Aosta;
+Valle d'Aosta; Lazio;
 
-Lombardia;
+Lombardia; Abruzzi;
 
-Trentino-Alto Adige;
+Trentino-Alto Adige; Molise;
 
-Veneto;
+Veneto; Campania;
 
-Friuli-Venezia Giulia;
+Friuli-Venezia Giulia; Puglia;
 
-Liguria;
+Liguria; Basilicata;
 
-Emilia-Romagna;
+Emilia-Romagna; Calabria;
 
-Toscana;
+Toscana; Sicilia;
 
-Umbria;
-
-Marche;
-
-Lazio;
-
-Abruzzi e Molise;
-
-Campania;
-
-Puglia;
-
-Basilicata;
-
-Calabria;
-
-Sicilia;
-
-Sardegna.
+Umbria; Sardegna.
 
 ## Art. 132.
 
