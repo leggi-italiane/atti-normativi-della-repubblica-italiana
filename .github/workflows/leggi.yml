@@ -1,0 +1,57 @@
+name: leggi
+on:
+  schedule: [{cron: "37 3 * * *"}, {cron: "17 4 2 * *"}]          # every night what changed; once a month everything, from zero
+  workflow_dispatch:
+    inputs: {what: {type: choice, options: [notte, tutto], default: notte}}
+concurrency: {group: "leggi-${{ github.event.schedule || inputs.what }}"}
+permissions: {contents: read}
+jobs:
+  notte:
+    if: github.event.schedule == '37 3 * * *' || inputs.what == 'notte'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: feder-cr/lawreplay, path: engine}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Che cosa è cambiato, come commit
+        run: |
+          git clone --bare --depth 1 --no-single-branch "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" law
+          cd engine && python -m lawreplay nation it update ../law
+      - run: git -C law push --atomic origin main state
+  plan:
+    if: github.event.schedule == '17 4 2 * *' || inputs.what == 'tutto'
+    runs-on: ubuntu-latest
+    outputs: {sources: "${{ steps.s.outputs.sources }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: feder-cr/lawreplay}
+      - id: s
+        run: echo "sources=$(python -m lawreplay nation it sources)" >> "$GITHUB_OUTPUT"
+  read:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: {fail-fast: false, max-parallel: 6, matrix: {source: "${{ fromJson(needs.plan.outputs.sources) }}"}}
+    name: read ${{ matrix.source.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: feder-cr/lawreplay}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m lawreplay nation it read "${{ matrix.source.name }}" "piece/${{ matrix.source.name }}" --expect ${{ matrix.source.acts }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "piece-${{ matrix.source.name }}", path: "piece/*/commits.jsonl", retention-days: 5}
+  compare:
+    needs: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: feder-cr/lawreplay, path: engine}
+      - uses: actions/download-artifact@v4
+        with: {pattern: piece-*, path: pieces, merge-multiple: false}
+      - run: |
+          git clone --bare --depth 1 --branch state "https://github.com/${{ github.repository }}" law
+          cd engine && python -m lawreplay nation it differences ../law $(find ../pieces -name commits.jsonl -printf '%h ')
