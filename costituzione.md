@@ -862,83 +862,103 @@ La legge determina quali organi di giurisdizione possono annullare gli atti dell
 
 ## Art. 114.
 
-La Repubblica si riparte in Regioni, Provincie e Comuni.
+La Repubblica e' costituita dai Comuni, dalle Province, dalle Citta' metropolitane, dalle Regioni e dallo Stato.
 
-## Art. 115.
+I Comuni, le Province, le Citta' metropolitane e le Regioni sono enti autonomi con propri statuti, poteri e funzioni secondo i principi fissati dalla Costituzione.
 
-Le Regioni sono costituite in enti autonomi con propri poteri e funzioni secondo i principi fissati nella Costituzione.
+Roma e' la capitale della Repubblica. La legge dello Stato disciplina il suo ordinamento.
 
 ## Art. 116.
 
-Alla Sicilia, alla Sardegna, al Trentino-Alto Adige, al Friuli-Venezia Giulia e alla Valle d'Aosta sono attribuite forme e condizioni particolari di autonomia, secondo statuti speciali adottati con leggi costituzionali.
+Il Friuli Venezia Giulia, la Sardegna, la Sicilia, il Trentino-Alto Adige/Südtirol e la Valle d'Aosta/Vallee d'Aoste dispongono di forme e condizioni particolari di autonomia, secondo i rispettivi statuti speciali adottati con legge costituzionale.
+
+La Regione Trentino-Alto Adige/Südtirol e' costituita dalle Province autonome di Trento e di Bolzano.
+
+Ulteriori forme e condizioni particolari di autonomia, concernenti le materie di cui al terzo comma dell'articolo 117 e le materie indicate dal secondo comma del medesimo articolo alle lettere l), limitatamente all'organizzazione della giustizia di pace, n) e s), possono essere attribuite ad altre Regioni, con legge dello Stato, su iniziativa della Regione interessata, sentiti gli enti locali, nel rispetto dei principi di cui all'articolo 119. La legge e' approvata dalle Camere a maggioranza assoluta dei componenti, sulla base di intesa fra lo Stato e la Regione interessata.
 
 ## Art. 117.
 
-La Regione emana per le seguenti materie norme legislative nei limiti dei principi fondamentali stabiliti dalle leggi dello Stato, sempreche' le norme stesse non siano in contrasto con l'interesse nazionale e con quello di altre Regioni:
+La potesta' legislativa e' esercitata dallo Stato e dalle Regioni nel rispetto della Costituzione, nonche' dei vincoli derivanti dall'ordinamento comunitario e dagli obblighi internazionali.
 
-ordinamento degli uffici e degli enti amministrativi dipendenti dalla Regione;
+Lo Stato ha legislazione esclusiva nelle seguenti materie:
 
-circoscrizioni comunali;
+a) politica estera e rapporti internazionali dello Stato; rapporti dello Stato con l'Unione europea; diritto di asilo e condizione giuridica dei cittadini di Stati non appartenenti all'Unione europea;
 
-polizia locale urbana e rurale;
+b) immigrazione;
 
-fiere e mercati;
+c) rapporti tra la Repubblica e le confessioni religiose;
 
-beneficenza pubblica ed assistenza sanitaria ed ospedaliera;
+d) difesa e Forze armate; sicurezza dello Stato; armi, munizioni ed esplosivi;
 
-istruzione artigiana e professionale e assistenza scolastica;
+e) moneta, tutela del risparmio e mercati finanziari; tutela della concorrenza; sistema valutario; sistema tributario e contabile dello Stato; perequazione delle risorse finanziarie;
 
-musei e biblioteche di enti locali;
+f) organi dello Stato e relative leggi elettorali; referendum statali; elezione del Parlamento europeo;
 
-urbanistica;
+g) ordinamento e organizzazione amministrativa dello Stato e degli enti pubblici nazionali;
 
-turismo ed industria alberghiera;
+h) ordine pubblico e sicurezza, ad esclusione della polizia amministrativa locale;
 
-tranvie e linee automobilistiche d'interesse regionale;
+i) cittadinanza, stato civile e anagrafi;
 
-viabilita', acquedotti e lavori pubblici di interesse regionale; navigazione e porti lacuali;
+l) giurisdizione e norme processuali; ordinamento civile e penale; giustizia amministrativa;
 
-acque minerali e termali;
+m) determinazione dei livelli essenziali delle prestazioni concernenti i diritti civili e sociali che devono essere garantiti su tutto il territorio nazionale;
 
-cave e torbiere;
+n) norme generali sull'istruzione;
 
-caccia;
+o) previdenza sociale;
 
-pesca nelle acque interne;
+p) legislazione elettorale, organi di governo e funzioni fondamentali di Comuni, Province e Citta' metropolitane;
 
-agricoltura e foreste;
+q) dogane, protezione dei confini nazionali e profilassi internazionale;
 
-artigianato.
+r) pesi, misure e determinazione del tempo; coordinamento informativo statistico e informatico dei dati dell'amministrazione statale, regionale e locale; opere dell'ingegno;
 
-Altre materie indicate da leggi costituzionali.
+s) tutela dell'ambiente, dell'ecosistema e dei beni culturali.
 
-Le leggi della Repubblica possono demandare alla Regione il potere di emanare norme per la loro attuazione.
+Sono materie di legislazione concorrente quelle relative a: rapporti internazionali e con l'Unione europea delle Regioni; commercio con l'estero; tutela e sicurezza del lavoro; istruzione, salva l'autonomia delle istituzioni scolastiche e con esclusione della istruzione e della formazione professionale; professioni; ricerca scientifica e tecnologica e sostegno all'innovazione per i settori produttivi; tutela della salute; alimentazione; ordinamento sportivo; protezione civile; governo del territorio; porti e aeroporti civili; grandi reti di trasporto e di navigazione; ordinamento della comunicazione; produzione, trasporto e distribuzione nazionale dell'energia; previdenza complementare e integrativa; armonizzazione dei bilanci pubblici e coordinamento della finanza pubblica e del sistema tributario; valorizzazione dei beni culturali e ambientali e promozione e organizzazione di attivita' culturali; casse di risparmio, casse rurali, aziende di credito a carattere regionale; enti di credito fondiario e agrario a carattere regionale. Nelle materie di legislazione concorrente spetta alle Regioni la potesta' legislativa, salvo che per la determinazione dei principi fondamentali, riservata alla legislazione dello Stato.
+
+Spetta alle Regioni la potesta' legislativa in riferimento ad ogni materia non espressamente riservata alla legislazione dello Stato.
+
+Le Regioni e le Province autonome di Trento e di Bolzano, nelle materie di loro competenza, partecipano alle decisioni dirette alla formazione degli atti normativi comunitari e provvedono all'attuazione e all'esecuzione degli accordi internazionali e degli atti dell'Unione europea, nel rispetto delle norme di procedura stabilite da legge dello Stato, che disciplina le modalita' di esercizio del potere sostitutivo in caso di inadempienza.
+
+La potesta' regolamentare spetta allo Stato nelle materie di legislazione esclusiva, salva delega alle Regioni. La potesta' regolamentare spetta alle Regioni in ogni altra materia. I Comuni, le Province e le Citta' metropolitane hanno potesta' regolamentare in ordine alla disciplina dell'organizzazione e dello svolgimento delle funzioni loro attribuite.
+
+Le leggi regionali rimuovono ogni ostacolo che impedisce la piena parita' degli uomini e delle donne nella vita sociale, culturale ed economica e promuovono la parita' di accesso tra donne e uomini alle cariche elettive.
+
+La legge regionale ratifica le intese della Regione con altre Regioni per il migliore esercizio delle proprie funzioni, anche con individuazione di organi comuni.
+
+Nelle materie di sua competenza la Regione puo' concludere accordi con Stati e intese con enti territoriali interni ad altro Stato, nei casi e con le forme disciplinati da leggi dello Stato.
 
 ## Art. 118.
 
-Spettano alla Regione le funzioni amministrative per le materie elencate nel precedente articolo, salvo quelle di interesse esclusivamente locale, che possono essere attribuite dalle leggi della Repubblica alle Provincie, ai Comuni o ad altri enti locali.
+Le funzioni amministrative sono attribuite ai Comuni salvo che, per assicurarne l'esercizio unitario, siano conferite a Province, Citta' metropolitane, Regioni e Stato, sulla base dei principi di sussidiarieta', differenziazione ed adeguatezza.
 
-Lo Stato puo' con legge delegare alla Regione l'esercizio di altre funzioni amministrative.
+I Comuni, le Province e le Citta' metropolitane sono titolari di funzioni amministrative proprie e di quelle conferite con legge statale o regionale, secondo le rispettive competenze.
 
-La Regione esercita normalmente le sue funzioni amministrative delegandole alle Provincie, ai Comuni o ad altri enti locali, o valendosi dei loro uffici.
+La legge statale disciplina forme di coordinamento fra Stato e Regioni nelle materie di cui alle lettere b) e h) del secondo comma dell'articolo 117, e disciplina inoltre forme di intesa e coordinamento nella materia della tutela dei beni culturali.
+
+Stato, Regioni, Citta' metropolitane, Province e Comuni favoriscono l'autonoma iniziativa dei cittadini, singoli e associati, per lo svolgimento di attivita' di interesse generale, sulla base del principio di sussidiarieta'.
 
 ## Art. 119.
 
-Le Regioni hanno autonomia finanziaria nelle forme e nei limiti stabiliti da leggi della Repubblica, che la coordinano con la finanza dello Stato, delle Provincie e dei Comuni.
+I Comuni, le Province, le Citta' metropolitane e le Regioni hanno autonomia finanziaria di entrata e di spesa.
 
-Alle Regioni sono attribuiti tributi propri e quote di tributi erariali, in relazione ai bisogni delle Regioni per le spese necessarie ad adempiere le loro funzioni normali.
+I Comuni, le Province, le Citta' metropolitane e le Regioni hanno risorse autonome. Stabiliscono e applicano tributi ed entrate propri, in armonia con la Costituzione e secondo i principi di coordinamento della finanza pubblica e del sistema tributario. Dispongono di compartecipazioni al gettito di tributi erariali riferibile al loro territorio.
 
-Per provvedere a scopi determinati, e particolarmente per valorizzare il Mezzogiorno e le Isole, lo Stato assegna per legge a singole Regioni contributi speciali.
+La legge dello Stato istituisce un fondo perequativo, senza vincoli di destinazione, per i territori con minore capacita' fiscale per abitante.
 
-La Regione ha un proprio demanio e patrimonio, secondo le modalita' stabilite con legge della Repubblica.
+Le risorse derivanti dalle fonti di cui ai commi precedenti consentono ai Comuni, alle Province, alle Citta' metropolitane e alle Regioni di finanziare integralmente le funzioni pubbliche loro attribuite.
+
+Per promuovere lo sviluppo economico, la coesione e la solidarieta' sociale, per rimuovere gli squilibri economici e sociali, per favorire l'effettivo esercizio dei diritti della persona, o per provvedere a scopi diversi dal normale esercizio delle loro funzioni, lo Stato destina risorse aggiuntive ed effettua interventi speciali in favore di determinati Comuni, Province, Citta' metropolitane e Regioni.
+
+I Comuni, le Province, le Citta' metropolitane e le Regioni hanno un proprio patrimonio, attribuito secondo i principi generali determinati dalla legge dello Stato. Possono ricorrere all'indebitamento solo per finanziare spese di investimento. E' esclusa ogni garanzia dello Stato sui prestiti dagli stessi contratti.
 
 ## Art. 120.
 
-La Regione non puo' istituire dazi d'importazione o esportazione o transito fra le Regioni.
+La Regione non puo' istituire dazi di importazione o esportazione o transito tra le Regioni, ne' adottare provvedimenti che ostacolino in qualsiasi modo la libera circolazione delle persone e delle cose tra le Regioni, ne' limitare l'esercizio del diritto al lavoro in qualunque parte del territorio nazionale.
 
-Non puo' adottare provvedimenti che ostacolino in qualsiasi modo la libera circolazione delle persone e delle cose fra le Regioni.
-
-Non puo' limitare il diritto dei cittadini di esercitare in qualunque parte del territorio nazionale la loro professione, impiego o lavoro.
+Il Governo puo' sostituirsi a organi delle Regioni, delle Citta' metropolitane, delle Province e dei Comuni nel caso di mancato rispetto di norme e trattati internazionali o della normativa comunitaria oppure di pericolo grave per l'incolumita' e la sicurezza pubblica, ovvero quando lo richiedono la tutela dell'unita' giuridica o dell'unita' economica e in particolare la tutela dei livelli essenziali delle prestazioni concernenti i diritti civili e sociali, prescindendo dai confini territoriali dei governi locali. La legge definisce le procedure atte a garantire che i poteri sostitutivi siano esercitati nel rispetto del principio di sussidiarieta' e del principio di leale collaborazione.
 
 ## Art. 121.
 
@@ -970,13 +990,11 @@ Lo statuto e' approvato e modificato dal Consiglio regionale con legge approvata
 
 Lo statuto e' sottoposto a referendum popolare qualora entro tre mesi dalla sua pubblicazione ne faccia richiesta un cinquantesimo degli elettori della Regione o un quinto dei componenti il Consiglio regionale. Lo statuto sottoposto a referendum non e' promulgato se non e' approvato dalla maggioranza dei voti validi.
 
-## Art. 124.
-
-Un commissario del Governo, residente nel capoluogo della Regione, sopraintende alle funzioni amministrative esercitate dallo Stato e le coordina con quelle esercitate dalla Regione.
+In ogni Regione, lo statuto disciplina il Consiglio delle autonomie locali, quale organo di consultazione fra la Regione e gli enti locali.
 
 ## Art. 125.
 
-Il controllo di legittimita' sugli atti amministrativi della Regione e' esercitato, in forma decentrata, da un organo dello Stato, nei modi e nei limiti stabiliti da leggi della Repubblica. La legge puo' in determinati casi ammettere il controllo di merito, al solo effetto di promuovere, con richiesta motivata, il riesame della deliberazione da parte del Consiglio regionale.
+COMMA ABROGATO DALLA L. COSTITUZIONALE 18 OTTOBRE 2001, N. 3.
 
 Nella Regione sono istituiti organi di giustizia amministrativa di primo grado, secondo l'ordinamento stabilito da legge della Repubblica. Possono istituirsi sezioni con sede diversa dal capoluogo della Regione.
 
@@ -990,29 +1008,9 @@ L'approvazione della mozione di sfiducia nei confronti del Presidente della Giun
 
 ## Art. 127.
 
-Ogni legge approvata dal Consiglio regionale e' comunicata al Commissario che, salvo il caso di apposizione da parte del Governo, deve vistarla nel termine di trenta giorni dalla comunicazione.
+Il Governo, quando ritenga che una legge regionale ecceda la competenza della Regione, puo' promuovere la questione di legittimita' costituzionale dinanzi alla Corte costituzionale entro sessanta giorni dalla sua pubblicazione.
 
-La legge e' promulgata nei dieci giorni dalla apposizione del visto ed entra in vigore non prima di quindici giorni dalla sua pubblicazione. Se una legge e' dichiarata urgente dal Consiglio regionale, e il Governo della Repubblica lo consente, la promulgazione e l'entrata in vigore non sono subordinate ai termini indicati.
-
-Il Governo della Repubblica, quando ritenga che una legge approvata dal Consiglio regionale ecceda la competenza della Regione o contrasti con gli interessi nazionali o con quelli di altre Regioni, la rinvia al Consiglio regionale nel termine fissato per l'apposizione del visto.
-
-Ove il Consiglio regionale la approvi di nuovo a maggioranza assoluta dei suoi componenti, il Governo della Repubblica puo', nei quindici giorni dalla comunicazione, promuovere la questione di legittimita' davanti alla Corte costituzionale, o quella di merito per contrasto di interessi davanti alle Camere. In caso di dubbio, la Corte decide di chi sia la competenza.
-
-## Art. 128.
-
-Le Provincie e i Comuni sono enti autonomi nell'ambito dei principi fissati da leggi generali della Repubblica, che ne determinano le funzioni.
-
-## Art. 129.
-
-Le Provincie e i Comuni sono anche circoscrizioni di decentramento statale e regionale.
-
-Le circoscrizioni provinciali possono essere suddivise in circondari con funzioni esclusivamente amministrative per un ulteriore decentramento.
-
-## Art. 130.
-
-Un organo della Regione, costituito nei modi stabiliti da legge della Repubblica, esercita, anche in forma decentrata, il controllo di legittimita' sugli atti delle Provincie, dei Comuni e degli altri enti locali.
-
-In casi determinati dalla legge puo' essere esercitato il controllo di merito, nella forma di richiesta motivata agli enti deliberanti di riesaminare la loro deliberazione.
+La Regione, quando ritenga che una legge o un atto avente valore di legge dello Stato o di un'altra Regione leda la sua sfera di competenza, puo' promuovere la questione di legittimita' costituzionale dinanzi alla Corte costituzionale entro sessanta giorni dalla pubblicazione della legge o dell'atto avente valore di legge.
 
 ## Art. 131.
 
@@ -1042,7 +1040,7 @@ Umbria; Sardegna.
 
 Si puo' con legge costituzionale, sentiti i Consigli regionali, disporre la fusione di Regioni esistenti o la creazione di nuove Regioni con un minimo di un milione d'abitanti, quando ne facciano richiesta tanti Consigli comunali che rappresentino almeno un terzo delle popolazioni interessate, e la proposta sia approvata con referendum dalla maggioranza delle popolazioni stesse.
 
-Si puo', con referendum e con legge della Repubblica, sentiti i Consigli regionali, consentire che Provincie e Comuni, che ne facciano richiesta, siano staccati da una Regione ed aggregati ad un'altra.
+Si puo', con l'approvazione della maggioranza delle popolazioni della Provincia o delle Province interessate e del Comune o dei Comuni interessati espressa mediante referendum e con legge della Repubblica, sentiti i Consigli regionali, consentire che Provincie e Comuni, che ne facciano richiesta, siano staccati da una Regione ed aggregati ad un'altra.
 
 ## Art. 133.
 
