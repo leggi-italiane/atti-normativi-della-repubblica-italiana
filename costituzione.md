@@ -1054,17 +1054,19 @@ sulle accuse promosse contro il Presidente della Repubblica ed i Ministri, a nor
 
 ## Art. 135.
 
-La Corte costituzionale e' composta di quindici giudici nominati per un terzo dal Presidente della Repubblica, per un terzo dal Parlamento in seduta comune e per un terzo dalle supreme magistrature ordinarie ed amministrative.
+La Corte costituzionale e' composta di quindici giudici nominati per un terzo dal Presidente della Repubblica, per un terzo dal Parlamento in seduta comune e per un terzo dalle supreme magistrature ordinaria ed amministrative.
 
-I giudici della Corte costituzionale sono scelti tra i magistrati anche a riposo delle giurisdizioni superiori ordinaria ed amministrative, i professori ordinari di universita' in materie giuridiche e gli avvocati dopo venti anni d'esercizio.
+I giudici della Corte costituzionale sono scelti fra i magistrati anche a riposo delle giurisdizioni superiori ordinaria ed amministrative, i professori ordinari di universita' in materie giuridiche e gli avvocati dopo venti anni di esercizio.
 
-La Corte elegge il presidente fra i suoi componenti.
+I giudici della Corte costituzionale sono nominati per nove anni, decorrenti per ciascuno di essi dal giorno del giuramento, e non possono essere nuovamente nominati.
 
-I giudici sono nominati per dodici anni, si rinnovano parzialmente secondo le norme stabilite dalla legge e non sono immediatamente rieleggibili.
+Alla scadenza del termine il giudice costituzionale cessa dalla carica e dall'esercizio delle funzioni.
 
-L'ufficio di giudice della Corte e' incompatibile con quello di membro del Parlamento o d'un Consiglio regionale, con l'esercizio della professione d'avvocato, e con ogni carica ed ufficio indicati dalla legge.
+La Corte elegge tra i suoi componenti, secondo le norme stabilite dalla legge, il Presidente, che rimane in carica per un triennio, ed e' rieleggibile, fermi in ogni caso i termini di scadenza dall'ufficio di giudice.
 
-Nei giudizi d'accusa contro il Presidente della Repubblica e contro i Ministri intervengono, oltre i giudici ordinari della Corte, sedici membri eletti, all'inizio di ogni legislatura, dal Parlamento in seduta comune tra cittadini aventi i requisiti per l'eleggibilita' a senatore.
+L'ufficio di giudice della Corte e' incompatibile con quello di membro del Parlamento, di un Consiglio regionale, con l'esercizio della professione di avvocato e con ogni carica ed ufficio indicati dalla legge.
+
+Nei giudizi d'accusa contro il Presidente della Repubblica e contro i Ministri intervengono, oltre i giudici ordinari della Corte, sedici membri tratti a sorte da un elenco di cittadini aventi i requisiti per l'eleggibilita' a senatore, che il Parlamento compila ogni nove anni mediante elezione con le stesse modalita' stabilite per la nomina dei giudici ordinari.
 
 ## Art. 136.
 
@@ -1142,7 +1144,7 @@ Fino a quando non sia emanata la nuova legge sull'ordinamento giudiziario in con
 
 Fino a quando non entri in funzione la Corte costituzionale, la decisione delle controversie indicate nell'articolo 134 ha luogo nelle forme e nei limiti delle norme preesistenti all'entrata in vigore della Costituzione.
 
-I giudici della Corte costituzionale nominati nella prima composizione della Corte stessa non sono soggetti alla parziale rinnovazione e durano in carica dodici anni.
+COMMA ABROGATO DALLA L. COSTITUZIONALE 22 NOVEMBRE 1967, N. 2.
 
 ## VIII
 
