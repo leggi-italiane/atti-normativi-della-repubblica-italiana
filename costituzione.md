@@ -248,6 +248,8 @@ E' prescritto un esame di Stato per l'ammissione ai vari ordini e gradi di scuol
 
 Le istituzioni di alta cultura, universita' ed accademie, hanno il diritto di darsi ordinamenti autonomi nei limiti stabiliti dalle leggi dello Stato.
 
+La Repubblica riconosce il valore educativo, sociale e di promozione del benessere psicofisico dell'attivita' sportiva in tutte le sue forme.
+
 ## Art. 34.
 
 La scuola e' aperta a tutti.
